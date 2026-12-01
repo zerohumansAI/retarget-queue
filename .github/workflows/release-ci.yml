@@ -1,0 +1,10 @@
+name: release-ci
+on:
+  push:
+    branches:
+      - 'mergify/merge-queue/**'
+jobs:
+  release-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 30; exit 0
