@@ -1,0 +1,10 @@
+name: main-ci
+on:
+  push:
+    branches:
+      - 'mergify/merge-queue/**'
+jobs:
+  main-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 5; exit 1
