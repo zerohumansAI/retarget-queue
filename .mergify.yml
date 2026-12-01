@@ -1,0 +1,15 @@
+queue_rules:
+  - name: main-q
+    queue_conditions:
+      - base = main
+    merge_conditions:
+      - check-success = main-ci
+    batch_size: 1
+    merge_method: merge
+  - name: release-q
+    queue_conditions:
+      - base = release
+    merge_conditions:
+      - check-success = release-ci
+    batch_size: 1
+    merge_method: merge
